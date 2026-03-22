@@ -1,10 +1,10 @@
 # Git Assignment HeroVired
 
-Repository: https://github.com/pramod704/git_assignment_HeroVired
+Repository: https://github.com/Ashish111279/git_assignment_HeroVired
 
 ## 1. Git user config
-- `git config --global user.name "pramod704"`
-- `git config --global user.email "pramodsingh3503@gmail.com"`
+- `git config --global user.name "Ashish111279"`
+- `git config --global user.email "ashishchoudhary111@gmail.com"`
 
 ## 2. Branch setup and merges
 - `git checkout -b dev`
@@ -49,5 +49,5 @@ Repository: https://github.com/pramod704/git_assignment_HeroVired
 - `python geometry_calculator.py`
 
 ## 8. Submission
-- Provide repo link in Vlearn: https://github.com/pramod704/git_assignment_HeroVired
+- Provide repo link in Vlearn: (https://github.com/Ashish111279/git_assignment_HeroVired)
 - All branches pushed and features implemented
